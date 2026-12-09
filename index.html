@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>ROYAL RESTAURANT | Premium Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader-logo">♛</div>
+  <h2>ROYAL RESTAURANT</h2>
+  <div class="loader-line"></div>
+</div>
+
+<header class="header" id="header">
+  <a href="#home" class="logo">
+    <span class="crown">♛</span>
+    <span>ROYAL <small>RESTAURANT</small></span>
+  </a>
+
+  <nav class="nav" id="nav">
+    <a href="#home" data-i18n="home">Bosh sahifa</a>
+    <a href="#menu" data-i18n="menu">Menyu</a>
+    <a href="#about" data-i18n="about">Biz haqimizda</a>
+    <a href="#gallery" data-i18n="gallery">Galereya</a>
+    <a href="#reviews" data-i18n="reviews">Sharhlar</a>
+    <a href="#contact" data-i18n="contact">Aloqa</a>
+  </nav>
+
+  <div class="header-actions">
+    <select id="language" aria-label="Language">
+      <option value="uz">UZ</option>
+      <option value="ru">RU</option>
+      <option value="en">EN</option>
+    </select>
+    <button class="icon-btn" id="themeBtn" aria-label="Theme">☼</button>
+    <button class="cart-button" id="openCart">
+      🛒 <span data-i18n="cart">Savat</span>
+      <b id="cartCount">0</b>
+    </button>
+    <button class="hamburger" id="hamburger">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="eyebrow" data-i18n="heroEyebrow">✦ ROYAL DINING EXPERIENCE ✦</span>
+      <h1 data-i18n="heroTitle">Ta'mning haqiqiy <em>qirolligi</em></h1>
+      <p data-i18n="heroDesc">Har bir taomda san'at, har bir lahzada unutilmas taassurot.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-gold" data-i18n="viewMenu">Menyuni ko‘rish</a>
+        <a href="#booking" class="btn btn-outline" data-i18n="bookTable">Stol band qilish</a>
+      </div>
+      <div class="hero-bottom">
+        <span data-i18n="heroPoint1">✦ Premium ta'm</span>
+        <span data-i18n="heroPoint2">✦ Nafis muhit</span>
+        <span data-i18n="heroPoint3">✦ Mukammal xizmat</span>
+      </div>
+    </div>
+    <div class="hero-side">EST. 2020 — TASHKENT</div>
+  </section>
+
+  <section class="intro section">
+    <div class="intro-line"></div>
+    <span class="eyebrow" data-i18n="introEyebrow">BIZNING FALSAFAMIZ</span>
+    <h2 data-i18n="introTitle">Oddiy ovqatlanish emas,<br><em>bu — san'at.</em></h2>
+    <p data-i18n="introDesc">Eng sara mahsulotlar, mohir oshpazlar va betakror muhit bir joyda mujassam.</p>
+  </section>
+
+  <section class="menu-section section" id="menu">
+    <div class="section-heading">
+      <span class="eyebrow" data-i18n="menuEyebrow">ROYAL TASTE</span>
+      <h2 data-i18n="menuTitle">Bizning <em>menyu</em></h2>
+      <p data-i18n="menuDesc">Har bir taom mehr va mahorat bilan tayyorlanadi.</p>
+    </div>
+
+    <div class="menu-tools">
+      <div class="categories" id="categories"></div>
+      <input type="search" id="searchInput" data-i18n-placeholder="search" placeholder="🔍 Taom qidirish...">
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+    <p class="empty-message" id="emptyMessage" hidden data-i18n="empty">Taom topilmadi.</p>
+  </section>
+
+  <section class="about-section section" id="about">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Restaurant interior">
+      <div class="image-label">ROYAL EXPERIENCE</div>
+    </div>
+    <div class="about-content">
+      <span class="eyebrow" data-i18n="aboutEyebrow">BIZ HAQIMIZDA</span>
+      <h2 data-i18n="aboutTitle">Har bir mehmon — <em>qirol.</em></h2>
+      <p data-i18n="aboutDesc">ROYAL RESTAURANT — nafislik, yuqori sifat va unutilmas ta'mlar uyg‘unligi. Biz mehmonlarimizga shunchaki taom emas, balki o‘ziga xos taassurot taqdim etamiz.</p>
+
+      <div class="about-features">
+        <div><span>✦</span><section><b data-i18n="feature1Title">Sara mahsulotlar</b><small data-i18n="feature1Desc">Har kuni yangi va sifatli masalliqlar.</small></section></div>
+        <div><span>✦</span><section><b data-i18n="feature2Title">Mohir oshpazlar</b><small data-i18n="feature2Desc">Professional oshpazlar jamoasi.</small></section></div>
+        <div><span>✦</span><section><b data-i18n="feature3Title">Premium xizmat</b><small data-i18n="feature3Desc">Har bir mehmon uchun alohida e'tibor.</small></section></div>
+      </div>
+      <a href="#booking" class="btn btn-gold" data-i18n="visitUs">Bizga tashrif buyuring</a>
+    </div>
+  </section>
+
+  <section class="stats section">
+    <div><strong data-count="12000">0</strong><span data-i18n="stat1">Mamnun mijozlar</span></div>
+    <div><strong data-count="28">0</strong><span data-i18n="stat2">Menyu mahsulotlari</span></div>
+    <div><strong data-count="15">0</strong><span data-i18n="stat3">Professional oshpazlar</span></div>
+    <div><strong data-count="6">0</strong><span data-i18n="stat4">Yillik tajriba</span></div>
+  </section>
+
+  <section class="gallery-section section" id="gallery">
+    <div class="section-heading">
+      <span class="eyebrow" data-i18n="galleryEyebrow">OUR ATMOSPHERE</span>
+      <h2 data-i18n="galleryTitle">Bizning <em>galereya</em></h2>
+      <p data-i18n="galleryDesc">ROYAL muhitini his qiling.</p>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=85" alt="Restoran zali" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=800&q=85" alt="Taom" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=85" alt="Restoran muhiti" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=85" alt="Grill" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=85" alt="Shirinlik" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=85" alt="Oshpaz taomi" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=800&q=85" alt="Taomlar" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=85" alt="Interyer" loading="lazy">
+    </div>
+  </section>
+
+  <section class="offers section">
+    <div class="section-heading">
+      <span class="eyebrow" data-i18n="offersEyebrow">EXCLUSIVE OFFERS</span>
+      <h2 data-i18n="offersTitle">Maxsus <em>takliflar</em></h2>
+    </div>
+    <div class="offer-grid">
+      <article class="offer-card offer-one">
+        <span>FAMILY SPECIAL</span>
+        <h3 data-i18n="familyTitle">Oilaviy qirollik seti</h3>
+        <p data-i18n="familyDesc">Butun oila uchun mazali va to‘yimli dasturxon.</p>
+        <b>299 000 so‘m</b>
+        <button class="btn btn-gold" data-offer="23" data-i18n="orderNow">Buyurtma berish</button>
+      </article>
+      <article class="offer-card offer-two">
+        <span>VIP EXPERIENCE</span>
+        <h3 data-i18n="vipTitle">VIP kechki menyu</h3>
+        <p data-i18n="vipDesc">O‘zgacha kecha uchun maxsus taomlar.</p>
+        <b>450 000 so‘m</b>
+        <button class="btn btn-gold" data-offer="24" data-i18n="orderNow">Buyurtma berish</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="reviews-section section" id="reviews">
+    <div class="section-heading">
+      <span class="eyebrow" data-i18n="reviewsEyebrow">GUEST REVIEWS</span>
+      <h2 data-i18n="reviewsTitle">Mijozlarimiz <em>fikri</em></h2>
+    </div>
+    <div class="review-box">
+      <div class="review-stars">★★★★★</div>
+      <p id="reviewText"></p>
+      <h3 id="reviewName"></h3>
+      <span id="reviewRole"></span>
+      <div class="review-controls">
+        <button id="prevReview" aria-label="Previous">←</button>
+        <div id="reviewDots"></div>
+        <button id="nextReview" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking-section section" id="booking">
+    <div class="booking-info">
+      <span class="eyebrow" data-i18n="bookingEyebrow">RESERVE YOUR TABLE</span>
+      <h2 data-i18n="bookingTitle">Unutilmas kecha<br><em>sizni kutmoqda.</em></h2>
+      <p data-i18n="bookingDesc">O‘zingizga qulay vaqtni tanlang va stolingizni oldindan band qiling.</p>
+      <div class="booking-detail" data-i18n="phoneInfo">☎ +998 90 123 45 67</div>
+      <div class="booking-detail" data-i18n="hoursInfo">◷ Har kuni: 10:00 — 23:00</div>
+    </div>
+
+    <form class="booking-form" id="bookingForm">
+      <h3 data-i18n="bookingFormTitle">Stol band qilish</h3>
+      <label><span data-i18n="nameLabel">Ism va familiya</span><input type="text" id="guestName" data-i18n-placeholder="namePlaceholder" placeholder="Ismingiz" required minlength="3"></label>
+      <label><span data-i18n="phoneLabel">Telefon raqam</span><input type="tel" id="guestPhone" placeholder="+998 90 123 45 67" required></label>
+      <div class="form-row">
+        <label><span data-i18n="dateLabel">Sana</span><input type="date" id="bookingDate" required></label>
+        <label><span data-i18n="timeLabel">Vaqt</span><input type="time" id="bookingTime" required></label>
+      </div>
+      <label><span data-i18n="guestsLabel">Mehmonlar soni</span>
+        <select id="guestCount">
+          <option value="1" data-i18n="guest1">1 kishi</option>
+          <option value="2" selected data-i18n="guest2">2 kishi</option>
+          <option value="3" data-i18n="guest3">3 kishi</option>
+          <option value="4" data-i18n="guest4">4 kishi</option>
+          <option value="5" data-i18n="guest5">5 kishi</option>
+          <option value="6" data-i18n="guest6">6 kishi</option>
+          <option value="8" data-i18n="guest8">8 kishi</option>
+          <option value="10" data-i18n="guest10">10 kishi</option>
+        </select>
+      </label>
+      <label><span data-i18n="noteLabel">Qo‘shimcha izoh</span><textarea id="bookingNote" data-i18n-placeholder="notePlaceholder" placeholder="Maxsus talablaringiz..."></textarea></label>
+      <button class="btn btn-gold full-btn" type="submit" data-i18n="submitBooking">Stolni band qilish →</button>
+      <small class="form-note" data-i18n="bookingNoteInfo">Demo: bron ma'lumotlari ushbu brauzerda saqlanadi. Haqiqiy tasdiqlash uchun backend kerak.</small>
+    </form>
+  </section>
+
+  <section class="contact-section section" id="contact">
+    <span class="eyebrow" data-i18n="contactEyebrow">FIND US</span>
+    <h2 data-i18n="contactTitle">Biz bilan <em>bog‘laning</em></h2>
+    <p data-i18n="addressInfo">Manzil: Toshkent shahri, markaziy ko‘cha</p>
+    <p data-i18n="contactPhone">Telefon: +998 90 123 45 67</p>
+    <p data-i18n="contactHours">Ish vaqti: 10:00 — 23:00</p>
+    <a class="btn btn-outline" href="https://maps.google.com/?q=Tashkent+Uzbekistan" target="_blank" rel="noopener" data-i18n="mapButton">Xaritada ko‘rish</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <a href="#home" class="logo"><span class="crown">♛</span><span>ROYAL <small>RESTAURANT</small></span></a>
+  <p data-i18n="footerSlogan">Ta'mning haqiqiy qirolligi.</p>
+  <div class="socials">
+    <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+  </div>
+  <small data-i18n="copyright">© 2026 ROYAL RESTAURANT. Barcha huquqlar himoyalangan.</small>
+</footer>
+
+<div class="overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="drawer-header">
+    <h2 data-i18n="cartTitle">Savatingiz</h2>
+    <button id="closeCart" class="close-btn">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="total-row"><span data-i18n="total">Jami:</span><strong id="cartTotal">0 so‘m</strong></div>
+    <button class="btn btn-gold full-btn" id="checkoutBtn" data-i18n="checkout">Buyurtma berish</button>
+    <small data-i18n="demoCheckout">Demo buyurtma: haqiqiy yetkazib berish va to‘lov tizimi ulanmagan.</small>
+  </div>
+</aside>
+
+<div class="lightbox" id="lightbox">
+  <button id="closeLightbox">✕</button>
+  <img id="lightboxImage" src="" alt="Gallery image">
+</div>
+
+<button class="back-top" id="backTop" aria-label="Top">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
